@@ -1,0 +1,26 @@
+[project]
+name = "my-app"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+build-nuitka = [
+    "nuitka>=2.0",
+    "ordered-set>=4.1",
+]
+build-pyinstaller = [
+    "pyinstaller>=6.0",
+]
+build-cython = [
+    "cython>=3.0",
+    "setuptools>=70.0",
+]
+# All build tools
+build = [
+    "nuitka>=2.0",
+    "ordered-set>=4.1",
+    "pyinstaller>=6.0",
+    "cython>=3.0",
+    "setuptools>=70.0",
+]

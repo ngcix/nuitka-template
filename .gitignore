@@ -1,0 +1,26 @@
+# Build
+build/
+dist/
+*.build/
+*.dist/
+*.onefile-build/
+*.spec
+*.egg-info/
+
+# Cython
+*.c
+*.so
+*.pyd
+*.pyo
+
+# Python
+__pycache__/
+*.pyc
+.venv
+
+# IDE
+.vscode/
+.idea/
+
+# Pyenv
+.python-version
